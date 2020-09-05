@@ -1,4 +1,4 @@
-![arquitectura](https://github.com/leadiaz/TTIP-TASK_MAN-Documentation/blob/master/imagenes/arquitectura.jpeg)
+![arquitectura](https://github.com/leadiaz/TTIP-TASKMAN-Documentation/blob/master/imagenes/arquitectura.jpg)
 
 ## Dominio
 <p> En el BackEnd se va a utilizar como lenguaje Java 11 y para el servicios REST para interactuar con el dominio y la DB. 
