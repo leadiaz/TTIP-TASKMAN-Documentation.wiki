@@ -12,4 +12,4 @@
 * Creación de proyectos
 * Creación de tareas(simples o complejas) y asignarlas 
 * Asignar roles al proyecto
-* Comunicarse por medio de un chat interno con otros miembros del proyecto
+
