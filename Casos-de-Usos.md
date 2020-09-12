@@ -1,4 +1,4 @@
-[[https://github.com/leadiaz/TTIP-TASKMAN-Documentation/blob/master/imagenes/casos%20de%20uso.png?raw=true]]
+[[https://github.com/leadiaz/TTIP-TASKMAN-Documentation/blob/master/imagenes/casos%20de%20uso.png]]
 
 ### *Registro*
 * El usuario debe ingresar su nombre/s
