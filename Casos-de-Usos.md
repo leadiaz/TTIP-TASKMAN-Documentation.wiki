@@ -1,3 +1,5 @@
+[[https://github.com/leadiaz/TTIP-TASKMAN-Documentation/blob/master/imagenes/casos%20de%20uso.png?raw=true]]
+
 ### *Registro*
 * El usuario debe ingresar su nombre/s
 * El usuario debe ingresar su apellido/s
