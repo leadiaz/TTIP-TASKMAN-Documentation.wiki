@@ -1,6 +1,6 @@
 # Casos de uso
 
-[[https://github.com/leadiaz/TTIP-TASKMAN-Documentation/blob/master/imagenes/Entrega1CasosUsos.png]]
+[[https://github.com/leadiaz/TTIP-TASKMAN-Documentation/blob/master/imagenes/Entrega1CasoUso.png]]
 
 
 ### *Crear Tareas*
