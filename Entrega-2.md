@@ -1,4 +1,4 @@
-[[https://github.com/leadiaz/TTIP-TASKMAN-Documentation/blob/master/imagenes/Entrega2Caso.png]]
+[[https://github.com/leadiaz/TTIP-TASKMAN-Documentation/blob/master/imagenes/Entrega2Casos.png]]
 
 
 ### *Crear Tareas*
