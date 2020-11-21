@@ -18,7 +18,7 @@
 * Se agregaron validacions de backend y de frontend.
 
 ### *Actualizar datos Usuarios*
-* Actualizar los datos del usuario
+* La posibilidad de que un usuario pueda modificar sus datos.
 
 ### *Separar tareas simples y complejas*
 * Se separaron las tareas en simples y complejas.
