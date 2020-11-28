@@ -11,5 +11,4 @@
 ## Funcionalidades
 * Creación de proyectos
 * Creación de tareas(simples o complejas) y asignarlas 
-* Asignar roles al proyecto
 
